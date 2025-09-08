@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban task management web app</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">    
+<script src="main.js" defer></script>
+</head>
+<body>
+    <div class=""></div>
+    <main class="main" id="main">
+        <div class="side" id="side">
+            <div class="side-up">
+                <div class="logo"><div class="lines"><div class="l l-1"></div><div class="l l-2"></div><div class="l l-3"></div></div>kanban</div>
+                
+                <div class="all-boards">ALL BOARDS (<span class="board-num" id="board-num">4</span>)</div>
+                <nav class="nav" id="nav"> </nav>
+                <a class="new" id="new" href="#">+ Create New Board</a>
+                <!-- Nev board modal -->
+                 <dialog class="modal new-board" id="new-board-modal">
+                    <h2 class="modal-header">Create New Board</h2>
+                    <form action="" class="new-board-form" id="new-board-form">
+                        <div class="input-cont new-board-input-cont" id="new-board-input-cont">
+                            <label for="new-board-name" class="label">New Board Name</label>
+                            <input type="text" class="input" id="new-board-name">
+                        </div>
+                        <button class="new-board-btn btn" id="new-board-btn" type="submit">+Create Board</button>
+                    </form>
+                 </dialog>
+                <!-- New board modal -->
+            </div>
+            <div class="side-down">
+                <div class="theme-cont">
+                    <i class="bi bi-sun-fill"></i>
+                    <button id="theme-svitch" class="theme-svitch"></button>
+                    <i class="bi bi-moon-stars-fill"></i>
+                </div>
+                <div class="hide-side" id="hide-side"><i class="bi bi-eye-slash-fill"></i><span>Hide Sidebar</span></div>
+            </div>
+        </div>
+        <div class="board" id="board">
+            <div class="board-header">
+                <div class="board-header-cont">
+
+                    <h2 class="board-name" id="board-name">Platform Launch</h2>
+                    <div class="add-task-cont">
+                        <button class="add-task" id="add-task">+Add New Task</button>
+                        <div class="board-options" id="board-options">
+                            <i class="bi bi-three-dots-vertical"></i>
+                            <dialog class="board-options-modal" id="board-options-modal">
+                                <h3 class="options-header">Options:</h3>
+                                <button class="o-btn rename-board" id="rename-board">Rename this Board</button>
+                                <button class="o-btn delete-board" id="delete-board">Delete this Board</button>
+                            </dialog>
+                        </div>
+                    </div>
+                </div>
+                <!-- Modal -->
+                <dialog class="modal new-task" id="modal">
+                    <h2 class="modal-header">Add New Task</h2>
+                    <form class="form new-task-form" id="new-task-form" method="dialog">
+                        <!-- Input -->
+                        <div class="input-cont">
+                            <label for="title" class="label">Title</label>
+                            <input class="input title" id="title" name="descript" placeholder="e.g. Take coffee break" type="text">
+                        </div>
+                        <!-- Input -->
+                        <div class="input-cont">
+                            <label for="descript" class="label">Description</label>
+                            <textarea class="input descript" name="descript" id="descript" placeholder="e.g. Take it's always good to take a break. This 15 minute break will reacharge the batteries a little."></textarea>
+                            </div>
+                            <!-- Input -->
+                            <div class="input-cont sub-tasks-cont" id="sub-tasks-cont">
+                                <label for="subtask" class="label">Subtasks</label>
+                                <div class="sub-tasks-cont">
+                                    <div class="sub-task-cont">
+                                        <input class="input subtask" id="subtask-1" name="subtask-1" placeholder="e.g. Make coffee" type="text">
+                                        <i class="sub bi bi-x" ></i>
+                                    </div>
+                                    <div class="sub-task-cont">
+                                        <input class="input subtask" id="subtask-2" name="subtask-2" placeholder="e.g. Drink coffee & smile" type="text">
+                                        <i class="sub bi bi-x"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Input -->
+                            <!-- Add new subtask -->
+                            <div class="btn new-sub-task" id="new-sub-task">+Add New Subtask</div>
+                            <!-- Add new subtask -->
+                            <!-- Options -->
+                            <div class="input-cont">
+                                <label for="status" class="label">Status</label>
+                                <select class="input status" id="status">
+                                    <option class="option" value="todo" checked>Todo</option>
+                                    <option class="option" value="doing">Doing</option>
+                                    <option class="option" value="done">Done</option>
+                                </select>
+                            </div>
+                            <!-- Options -->
+                        <button type="submit" class="btn add-btn" id="add-btn">Add New Task</button>
+                    </form>
+                </dialog>
+                <!-- Modal -->
+            </div>
+            <div class="board-body">
+                <!-- New col modal -->
+                <dialog class="modal new-col" id="new-col">
+                    <h2 class="modal-header">New Column Name</h2>
+                    <form action="" class="new-col-form" id="new-col-form">
+                        <div class="input-cont">
+                            <input type="text" class="input" id="new-col-name" placeholder="etc: 'Still thinking'">
+                        </div>
+                        <button type="submit" class="btn new-col-btn" id="new-col-btn">+ Create New Column</button>
+                    </form>
+                </dialog>
+                <!-- New col modal -->
+                <!--Card Details Modal -->
+                 <dialog class="modal details" id="details">
+                     <div class="d-modal-header">
+                         <h3 class="m-heading">Research pricing points of various competitions and trial different business models</h3>
+                         <i class="bi bi-three-dots-vertical"></i>
+                        </div>
+                    <div class="modal-body">
+                        <p class="phar muted detail-desc">We know what we;re planing to build for version one. Now we need to finalise the pricing model we'll use. Keep iterating the subtasks until we have a coherent proposition.</p>
+                        <form action="" class="form" id="detail-form">
+                            <p class="phar sub-phar">Subtasks (<Span class="detail-sub-num">2 of 3</Span>)</p>
+                            <div class="input-cont d-input-cont">
+                                <input type="checkbox" checked class="check" id="task-a">
+                                <label for="task-1" class="label ">Research competition pricing and business models</label>
+                            </div>
+                            <div class="input-cont d-input-cont">
+                                <input type="checkbox" checked class="check checked" id="task-2">
+                                <label for="task-2" class="label">Outline a business model that works for our solution</label>
+                            </div>
+                            <div class="input-cont d-input-cont">
+                                <input type="checkbox" class="check" id="task-3">
+                                <label for="task-3" class="label">Talk to potential customers about our proposed solution and ask for fair price expectancy</label>
+                            </div>
+                            <!-- Options -->
+                            <div class="input-cont">
+                                <label for="status" class="label">Status</label>
+                                <select class="input status" id="status">
+                                    <option class="option" value="todo">Todo</option>
+                                    <option class="option" value="done">Doing</option>
+                                    <option class="option" value="done">Done</option>
+                                </select>
+                            </div>
+                            <!-- Options -->
+                        </form>
+                    </div>
+                </dialog>
+                <!-- End Card Details Modal -->
+                <div class="col">
+                    <div class="desc todo"><div class="circle todo-circle"></div>TODO (<snan id="todo-num">4</snan>)</div>
+                    <div class="col-body" id="todo">
+
+                        <div class="card">
+                            <div class="card-header">Build UI for onboarding flow</div>
+                            <div class="sub-num">0 of 3 subtasks</div>
+                        </div>
+                        <div class="card">
+                            <div class="card-header">Build UI for onboarding flow</div>
+                            <div class="sub-num">0 of 3 subtasks</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="desc doing"><div class="circle doing-circle"></div>DOING (<snan id="doing-num">4</snan>)</div>
+                    <div class="col-body" id="doing">
+
+                        <div class="card">
+                            <div class="card-header">Build UI for onboarding flow</div>
+                            <div class="sub-num">0 of 3 subtasks</div>
+                        </div>
+                        <div class="card">
+                            <div class="card-header">Build UI for onboarding flow</div>
+                            <div class="sub-num">0 of 3 subtasks</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="desc done"><div class="circle done-circle"></div>DONE (<snan id="done-num">4</snan>)</div>
+                    <div class="col-body" id="done">
+                    <div class="card">
+
+                            <div class="card-header">Build UI for onboarding flow</div>
+                            <div class="sub-num">0 of 3 subtasks</div>
+                        </div>
+                        <div class="card" id="details-card">
+                            <div class="card-header">Open details modal</div>
+                            <div class="sub-num">0 of 3 subtasks</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col plus" id="plus">
+                    <div class="col-body-plus" id="col-body-plus">+New Column</div>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>

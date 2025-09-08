@@ -1,0 +1,575 @@
+[
+    {
+        "boardName": "Platform Launch",
+        "tasks": [
+            {
+                "title": "Build UI onboarding flow",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "todo",
+                "subtasks": [
+                    {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Talk to potential customers about our proposed solution and ask for fair price expectancy",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Build UI for search",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "todo",
+                "subtasks": [
+                                        {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Build settings UI",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "todo",
+                "subtasks": [
+                    {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "QA and test all major user journeys",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "todo",
+                "subtasks": [
+                    {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Design settings and search pages",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "doing",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Talk to potential customers about our proposed solution and ask for fair price expectancy",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Add account management endpoints",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "doing",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Talk to potential customers about our proposed solution and ask for fair price expectancy",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Design onboarding flow",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "doing",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Talk to potential customers about our proposed solution and ask for fair price expectancy",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Add search endpoints",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "doing",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Add authentication endpoints",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "doing",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Research pricing points of various competitors and trial different busines models",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "doing",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Talk to potential customers about our proposed solution and ask for fair price expectancy",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Conduct 5 wireframe tests",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "done",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    }
+                ] 
+            },
+            {
+                "title": "Create wireframe prototype",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "done",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    }
+                ] 
+            },
+            {
+                "title": "Review results of usability tests and iterate",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "done",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Talk to potential customers about our proposed solution and ask for fair price expectancy",
+                        "subtaskDone": true
+                    }
+                ] 
+            },
+            {
+                "title": "Create paper prototype and conduct 10 usability tests with potential customers",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "done",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": true
+                    }
+                ] 
+            },
+            {
+                "title": "Market diskovery",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "done",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    }
+                ] 
+            },
+            {
+                "title": "Competitor analysis",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "done",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": true
+                    }
+                ] 
+            },
+            {
+                "title": "Research the market",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "done",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": true
+                    }
+                ] 
+            }
+        ]
+    },
+    {
+        "boardName": "Marketing Plan",
+        "tasks": [
+            {
+                "title": "QA and test all major user journeys",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "todo",
+                "subtasks": [
+                    {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Build UI onboarding flow",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "todo",
+                "subtasks": [
+                    {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Talk to potential customers about our proposed solution and ask for fair price expectancy",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Build UI for search",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "todo",
+                "subtasks": [
+                                        {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Design settings and search pages",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "doing",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Talk to potential customers about our proposed solution and ask for fair price expectancy",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+        
+            {
+                "title": "Add authentication endpoints",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "doing",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Research pricing points of various competitors and trial different busines models",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "doing",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Talk to potential customers about our proposed solution and ask for fair price expectancy",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Conduct 5 wireframe tests",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "done",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    }
+                ] 
+            },
+            {
+                "title": "Create wireframe prototype",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "done",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    }
+                ] 
+            },
+            {
+                "title": "Review results of usability tests and iterate",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "done",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Talk to potential customers about our proposed solution and ask for fair price expectancy",
+                        "subtaskDone": true
+                    }
+                ] 
+            },
+            {
+                "title": "Research the market",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "done",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": true
+                    }
+                ] 
+            }
+        ]
+    },
+    {
+        "boardName": "Roadmap",
+        "tasks": [
+            {
+                "title": "Build UI for search",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "todo",
+                "subtasks": [
+                                        {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "QA and test all major user journeys",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "todo",
+                "subtasks": [
+                    {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Build UI onboarding flow",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "todo",
+                "subtasks": [
+                    {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Talk to potential customers about our proposed solution and ask for fair price expectancy",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Design settings and search pages",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "doing",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Talk to potential customers about our proposed solution and ask for fair price expectancy",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+        
+            {
+                "title": "Add authentication endpoints",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "doing",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Research pricing points of various competitors and trial different busines models",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "doing",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": false
+                    },
+                    {
+                        "subtaskName": "Talk to potential customers about our proposed solution and ask for fair price expectancy",
+                        "subtaskDone": false
+                    }
+                ] 
+            },
+            {
+                "title": "Conduct 5 wireframe tests",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "done",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    }
+                ] 
+            },
+            {
+                "title": "Create wireframe prototype",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "done",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    }
+                ] 
+            },
+            {
+                "title": "Review results of usability tests and iterate",
+                "description": "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nostrum alias, quia eveniet magnam fugiat eligendi sed cumque cupiditate optio ea.",
+                "status": "done",
+                "subtasks": [
+                     {
+                        "subtaskName": "Research competition pricing and business models",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Outline a business model that works for our solution",
+                        "subtaskDone": true
+                    },
+                    {
+                        "subtaskName": "Talk to potential customers about our proposed solution and ask for fair price expectancy",
+                        "subtaskDone": true
+                    }
+                ] 
+            }
+        ]
+    }
+]
